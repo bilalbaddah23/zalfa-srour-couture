@@ -1,0 +1,93 @@
+[
+  {
+    "file": "/images/photo-2cff10f405b6db92.jpg",
+    "original": "C:\\Projects\\prospect-research\\nov22-ten-b\\zalfa-srour-couture\\assets\\01.jpg",
+    "sha256": "8133f06c8bc735c7c84ae1605f7b5c5ab93ef12888154e4c65c8ae4af414a213",
+    "originalDimensions": [
+      480,
+      640
+    ],
+    "webDimensions": [
+      480,
+      640
+    ]
+  },
+  {
+    "file": "/images/photo-81bd1b977e4eca0d.jpg",
+    "original": "C:\\Projects\\prospect-research\\nov22-ten-b\\zalfa-srour-couture\\assets\\02.jpg",
+    "sha256": "95944b4115994658f423b70779cb520bdb80537fe4ccb7f8e07511f21a880039",
+    "originalDimensions": [
+      480,
+      640
+    ],
+    "webDimensions": [
+      480,
+      640
+    ]
+  },
+  {
+    "file": "/images/photo-0bb107e6bb016d56.jpg",
+    "original": "C:\\Projects\\prospect-research\\nov22-ten-b\\zalfa-srour-couture\\assets\\04.jpg",
+    "sha256": "fc630956feb4392e8e4c31d7e5c0c31363d164273834009422a269d27b81b918",
+    "originalDimensions": [
+      516,
+      640
+    ],
+    "webDimensions": [
+      516,
+      640
+    ]
+  },
+  {
+    "file": "/images/photo-30dead4fdf094651.jpg",
+    "original": "C:\\Projects\\prospect-research\\nov22-ten-b\\zalfa-srour-couture\\assets\\06.jpg",
+    "sha256": "2014d65f5bb2840cb19adc05f09bf4305ade85a4155ea117f559a3036d3fe7fb",
+    "originalDimensions": [
+      496,
+      640
+    ],
+    "webDimensions": [
+      496,
+      640
+    ]
+  },
+  {
+    "file": "/images/photo-2f5b54f6fdc01d92.jpg",
+    "original": "C:\\Projects\\prospect-research\\nov22-ten-b\\zalfa-srour-couture\\assets\\07.jpg",
+    "sha256": "8c42ee20fc0aba8abbe8f5525ccd8434432f0cbf4083fce697db15afb717fb2b",
+    "originalDimensions": [
+      516,
+      640
+    ],
+    "webDimensions": [
+      516,
+      640
+    ]
+  },
+  {
+    "file": "/images/photo-d4fe4a76578692f0.jpg",
+    "original": "C:\\Projects\\prospect-research\\nov22-ten-b\\zalfa-srour-couture\\assets\\09.jpg",
+    "sha256": "e09ce1a7c9a5c90db2c5a11d893a7117ebca5180b451a78d8360b802fa551d89",
+    "originalDimensions": [
+      585,
+      640
+    ],
+    "webDimensions": [
+      585,
+      640
+    ]
+  },
+  {
+    "file": "/images/photo-efdba8269a9b256d.jpg",
+    "original": "C:\\Projects\\prospect-research\\nov22-ten-b\\zalfa-srour-couture\\assets\\12.jpg",
+    "sha256": "17ff93ceaba33e72ebca9d806e14ee5faf85c31f90367b384d77016d0affd347",
+    "originalDimensions": [
+      482,
+      640
+    ],
+    "webDimensions": [
+      482,
+      640
+    ]
+  }
+]

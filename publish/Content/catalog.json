@@ -1,0 +1,147 @@
+{
+  "brand": "Zalfa Srour Couture",
+  "contactMode": "instagram",
+  "phone": "",
+  "displayPhone": "",
+  "instagram": "https://www.instagram.com/zalfasrourcouture/",
+  "hours": "Confirm appointment times with the designer",
+  "hero": "/images/photo-0bb107e6bb016d56.jpg",
+  "story": "/images/photo-30dead4fdf094651.jpg",
+  "galleryImages": [
+    "/images/photo-2cff10f405b6db92.jpg",
+    "/images/photo-81bd1b977e4eca0d.jpg",
+    "/images/photo-0bb107e6bb016d56.jpg",
+    "/images/photo-30dead4fdf094651.jpg",
+    "/images/photo-2f5b54f6fdc01d92.jpg",
+    "/images/photo-d4fe4a76578692f0.jpg",
+    "/images/photo-efdba8269a9b256d.jpg"
+  ],
+  "products": [
+    {
+      "id": "ornate-silver-bridal-gown",
+      "name": "Ornate Silver Bridal Gown",
+      "collection": "Bridal",
+      "audience": "The edit",
+      "family": "",
+      "description": "A silver-toned full-skirt gown with a long train and geometric-looking embellished detailing, shown with a matching veil. This is a photographed design reference. Ask the designer to confirm tailoring, materials, price and appointment options.",
+      "notes": [],
+      "price": null,
+      "sizes": [
+        "Discuss with the designer"
+      ],
+      "images": [
+        "/images/photo-2cff10f405b6db92.jpg"
+      ],
+      "source": "https://www.instagram.com/zalfasrourcouture/p/DdRro-ZM-KR/"
+    },
+    {
+      "id": "silver-cape-gown",
+      "name": "Silver Cape Gown",
+      "collection": "Evening",
+      "audience": "The edit",
+      "family": "",
+      "description": "A silver-toned fitted long-sleeved gown with flowing cape panels and a high neckline. This is a photographed design reference. Ask the designer to confirm tailoring, materials, price and appointment options.",
+      "notes": [],
+      "price": null,
+      "sizes": [
+        "Discuss with the designer"
+      ],
+      "images": [
+        "/images/photo-81bd1b977e4eca0d.jpg"
+      ],
+      "source": "https://www.instagram.com/zalfasrourcouture/p/DcofCNqsdIg/"
+    },
+    {
+      "id": "champagne-cape-gown",
+      "name": "Champagne Cape Gown",
+      "collection": "Evening",
+      "audience": "The edit",
+      "family": "",
+      "description": "A champagne-toned gown with a fitted waist, long cape panels and a softly flared skirt. This is a photographed design reference. Ask the designer to confirm tailoring, materials, price and appointment options.",
+      "notes": [],
+      "price": null,
+      "sizes": [
+        "Discuss with the designer"
+      ],
+      "images": [
+        "/images/photo-0bb107e6bb016d56.jpg"
+      ],
+      "source": "https://www.instagram.com/zalfasrourcouture/p/Df-HCLZsDyP/"
+    },
+    {
+      "id": "blush-full-skirt-gown",
+      "name": "Blush Full-Skirt Gown",
+      "collection": "Evening",
+      "audience": "The edit",
+      "family": "",
+      "description": "A pale pink gown with long sleeves, a defined waist, textured embellishment and a sweeping full skirt. This is a photographed design reference. Ask the designer to confirm tailoring, materials, price and appointment options.",
+      "notes": [],
+      "price": null,
+      "sizes": [
+        "Discuss with the designer"
+      ],
+      "images": [
+        "/images/photo-30dead4fdf094651.jpg"
+      ],
+      "source": "https://www.instagram.com/zalfasrourcouture/p/Dfz13Los1iK/"
+    },
+    {
+      "id": "gold-draped-gown",
+      "name": "Gold Draped Gown",
+      "collection": "Evening",
+      "audience": "The edit",
+      "family": "",
+      "description": "A gold-toned floor-length gown with draping across the waist, long sleeves and flowing cape panels. This is a photographed design reference. Ask the designer to confirm tailoring, materials, price and appointment options.",
+      "notes": [],
+      "price": null,
+      "sizes": [
+        "Discuss with the designer"
+      ],
+      "images": [
+        "/images/photo-2f5b54f6fdc01d92.jpg"
+      ],
+      "source": "https://www.instagram.com/zalfasrourcouture/p/DfpnUPTNVa1/"
+    },
+    {
+      "id": "ivory-bridal-gown",
+      "name": "Ivory Bridal Gown",
+      "collection": "Bridal",
+      "audience": "The edit",
+      "family": "",
+      "description": "An ivory-toned full-skirt bridal gown with long sleeves, a high neckline and a long veil. This is a photographed design reference. Ask the designer to confirm tailoring, materials, price and appointment options.",
+      "notes": [],
+      "price": null,
+      "sizes": [
+        "Discuss with the designer"
+      ],
+      "images": [
+        "/images/photo-d4fe4a76578692f0.jpg"
+      ],
+      "source": "https://www.instagram.com/zalfasrourcouture/p/DfXhN3VDE_l/"
+    },
+    {
+      "id": "champagne-embroidered-gown",
+      "name": "Champagne Embroidered Gown",
+      "collection": "Evening",
+      "audience": "The edit",
+      "family": "",
+      "description": "A champagne-toned long-sleeved gown with curved embroidered-looking detailing and a broad flared skirt. This is a photographed design reference. Ask the designer to confirm tailoring, materials, price and appointment options.",
+      "notes": [],
+      "price": null,
+      "sizes": [
+        "Discuss with the designer"
+      ],
+      "images": [
+        "/images/photo-efdba8269a9b256d.jpg"
+      ],
+      "source": "https://www.instagram.com/zalfasrourcouture/p/DfPvXT_MotH/"
+    }
+  ],
+  "services": [],
+  "branches": [
+    {
+      "name": "Bir Hassan, facing Golf entrance, Al Safarat Street, Beirut",
+      "mapUrl": "https://maps.app.goo.gl/NWQjesr7atftRQ7A6?g_st=iw"
+    }
+  ]
+}
